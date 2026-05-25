@@ -1,0 +1,50 @@
+.dt-nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.2rem 5vw;
+  background: rgba(5,8,16,0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  
+}
+
+.dt-nav-logo {
+  font-family: 'Orbitron', monospace;
+  font-size: 1.4rem; font-weight: 900;
+  color: var(--cyan);
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 20px var(--cyan);
+}
+.dt-nav-logo span { color: var(--violet); }
+
+.dt-nav-links { display: flex; gap: 2rem; list-style: none; }
+.dt-nav-links a {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.78rem; color: var(--dim);
+  text-decoration: none;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+.dt-nav-links a:hover { color: var(--cyan); text-shadow: 0 0 12px var(--cyan); }
+
+.dt-nav-cta {
+  
+  text-decoration: none;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.75rem;
+  padding: 0.55rem 1.4rem;
+  border: 1px solid var(--cyan);
+  background: transparent; color: var(--cyan);
+  cursor: pointer;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  transition: all 0.3s;
+  clip-path: polygon(8px 0%,100% 0%,100% calc(100% - 8px),calc(100% - 8px) 100%,0% 100%,0% 8px);
+
+}
+.dt-nav-cta:hover { background: var(--cyan); color: var(--bg); box-shadow: var(--glow); }
+
+
+
+@media (max-width: 768px) {
+  .dt-nav-links { display: none; }
+}
